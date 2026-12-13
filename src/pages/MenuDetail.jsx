@@ -3,7 +3,7 @@ import Container from "../components/Container/Container";
 import Button from "../components/Button/Button";
 import { useState, useEffect } from "react";
 import { useCart } from "../context/CartContext";
-
+import API_BASE_URL from "../config/api";
 
 function MenuDetail() {
 
@@ -29,7 +29,7 @@ function MenuDetail() {
   // Ambil data menu dari API
   useEffect(() => {
 
-    fetch(`http://localhost:5000/api/menu/${id}`)
+    fetch(`${API_BASE_URL}/menu/${id}`)
 
       .then((response) => {
 
